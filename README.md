@@ -11,7 +11,7 @@
 </p>
 
 ### Video 
-[Building an SEO Monitoring System with Python, Celery, and SERP Scraper API](https://experts.oxylabs.io/lessons/building-seo-monitoring-system) (The API is now a part of Web Scraper API)
+[Building an SEO Monitoring System with Python, Celery, and SERP Scraper API](https://experts.oxylabs.io/lessons/building-seo-monitoring-system?utm_source=github&utm_medium=referral&utm_content=seo-monitoring&groupid=877) (The API is now a part of Web Scraper API)
 
 ### Abstract
 
